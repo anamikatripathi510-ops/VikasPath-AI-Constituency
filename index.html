@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VikasPath - AI Constituency Planner</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h2><i class="fa-solid fa-layer-group"></i> VikasPath</h2>
+        <ul>
+            <li class="active"><i class="fa-solid fa-chart-pie"></i> Dashboard</li>
+            <li><i class="fa-solid fa-map-location-dot"></i> Grievance Map</li>
+            <li><i class="fa-solid fa-wallet"></i> Fund Allocation</li>
+            <li><i class="fa-solid fa-users"></i> Citizen Portal</li>
+        </ul>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <header>
+            <h1>Constituency Development Dashboard</h1>
+            <div class="user-profile">Admin Portal <i class="fa-solid fa-circle-user"></i></div>
+        </header>
+
+        <!-- Stats Cards -->
+        <div class="stats-container">
+            <div class="card card-blue">
+                <h3>Total Budget</h3>
+                <p>₹5.00 Crore</p>
+            </div>
+            <div class="card card-green">
+                <h3>Allocated Funds</h3>
+                <p>₹3.20 Crore</p>
+            </div>
+            <div class="card card-orange">
+                <h3>Remaining Funds</h3>
+                <p>₹1.80 Crore</p>
+            </div>
+        </div>
+
+        <!-- Dashboard Grid -->
+        <div class="dashboard-grid">
+            <!-- Left: Mock AI Heatmap -->
+            <div class="grid-box heatmap-box">
+                <h3><i class="fa-solid fa-fire-flame-curved"></i> AI Grievance Hotspots</h3>
+                <div class="mock-map">
+                    <div class="hotspot pulse-red" style="top: 30%; left: 40%;">Sector 4 (Roads)</div>
+                    <div class="hotspot pulse-orange" style="top: 60%; left: 70%;">Ward 12 (Water)</div>
+                    <div class="hotspot pulse-yellow" style="top: 45%; left: 20%;">Sector 2 (Light)</div>
+                </div>
+            </div>
+
+            <!-- Right: AI Recommendations -->
+            <div class="grid-box ai-box">
+                <h3><i class="fa-solid fa-brain"></i> AI Priority Recommendations</h3>
+                <div class="ai-alert">
+                    <strong><i class="fa-solid fa-triangle-exclamation"></i> High Priority: Sector 4</strong>
+                    <p>42 complaints registered regarding broken main roads. Recommend allocating 40% of remaining funds for instant repair.</p>
+                </div>
+                <div class="ai-alert warning">
+                    <strong><i class="fa-solid fa-droplet"></i> Medium Priority: Ward 12</strong>
+                    <p>Water contamination issues reported by 150+ residents. Recommended filter plant pipeline setup.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
